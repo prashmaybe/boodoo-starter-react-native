@@ -22,3 +22,9 @@ npm start
 ## Deployment
 
 Use `eas build` (Expo Application Services) to build for iOS App Store and Google Play.
+
+## Links
+
+- **Website**: https://boodooframework.com/
+- **GitHub**: https://github.com/prashmaybe/boodoo
+- **npm**: https://www.npmjs.com/package/boodoo
