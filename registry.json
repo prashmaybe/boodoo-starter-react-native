@@ -1,0 +1,32 @@
+{
+    "name":  "boodoo-starter-react-native",
+    "version":  "1.0.0",
+    "description":  "React Native starter template built with Boodoo Framework mobile tokens and components.",
+    "layer":  "multi-page-template",
+    "stacks":  [
+                   "react-native"
+               ],
+    "repository":  "https://github.com/prashmaybe/boodoo-starter-react-native",
+    "boodooVersion":  "\u003e=1.0.0",
+    "license":  "MIT",
+    "keywords":  [
+                     "starter",
+                     "react-native",
+                     "mobile",
+                     "template"
+                 ],
+    "dependencies":  {
+
+                     },
+    "files":  [
+                  {
+                      "path":  "package.json",
+                      "stack":  "react-native"
+                  }
+              ],
+    "author":  {
+                   "name":  "Boodoo Framework",
+                   "github":  "prashmaybe",
+                   "url":  "https://github.com/prashmaybe"
+               }
+}
